@@ -1,0 +1,33 @@
+# Grab Everything
+
+A cozy first-person tidying game for phones. Walk through a messy house, grab the clutter, and put every color back in its own row. Finish a room, get paid, and spend it on upgrades.
+
+**Play:** https://jinji26.github.io/grab-everything/
+
+- Five rooms: bedroom, bathroom, kitchen, living room, garage
+- Upgrades earned only by playing: more slots, radar, magnet, auto put-away, Cannon arm, big bag
+- No ads, no timers, no payments
+- Progress saves on your device. Settings has a save code for moving to another phone.
+
+## Full screen
+
+- **iPhone:** open the link in Safari, tap Share, then Add to Home Screen, and play from the new icon.
+- **Android:** tap Play and it goes full screen. You can also install it from the browser menu.
+
+## Files
+
+| Path | What it is |
+| --- | --- |
+| `index.html` | The whole game: data at the top of the script, then the engine |
+| `m/` | Shapes and colors for the scanned items |
+| `t/` | Floor, wall and material textures |
+| `i/` | Title screen pictures |
+| `lib/` | Three.js r159 |
+
+To add a house, copy a house block in `HOUSES` near the top of the script and change its rooms.
+
+## Credits
+
+- Item scans and surface photos: [Poly Haven](https://polyhaven.com), CC0
+- 3D engine: [Three.js](https://threejs.org), MIT license (see `lib/three-LICENSE.txt`)
+- Fonts: Lilita One and Outfit, from Google Fonts
