@@ -7,6 +7,7 @@ A cozy first-person tidying game for phones. Walk through a messy house, grab th
 - Maple Street: bedroom, bathroom, kitchen, living room, garage
 - Sunny Side Mall, once the house is finished: clothes, toy, candy, sports and music shops
 - Paper Lantern Books, once the mall is finished: kids, comics, cooking, travel and mystery sections
+- Holiday House, once the bookstore is finished: Christmas, Halloween, Easter, July 4th, St. Patrick's, Valentine's, Thanksgiving and New Year's
 - Upgrades earned only by playing: more slots, radar, magnet, auto put-away, Cannon arm, big bag
 - No ads, no timers, no payments
 - Progress saves on your device. Settings has a save code for moving to another phone.
