@@ -4,7 +4,8 @@ A cozy first-person tidying game for phones. Walk through a messy house, grab th
 
 **Play:** https://jinji26.github.io/grab-everything/
 
-- Five rooms: bedroom, bathroom, kitchen, living room, garage
+- Maple Street: bedroom, bathroom, kitchen, living room, garage
+- Sunny Side Mall, once the house is finished: clothes, toy, candy, sports and music shops
 - Upgrades earned only by playing: more slots, radar, magnet, auto put-away, Cannon arm, big bag
 - No ads, no timers, no payments
 - Progress saves on your device. Settings has a save code for moving to another phone.
@@ -24,7 +25,7 @@ A cozy first-person tidying game for phones. Walk through a messy house, grab th
 | `i/` | Title screen pictures |
 | `lib/` | Three.js r159 |
 
-To add a house, copy a house block in `HOUSES` near the top of the script and change its rooms.
+To add a place, copy a block in `HOUSES` near the top of the script and change its rooms.
 
 ## Credits
 
